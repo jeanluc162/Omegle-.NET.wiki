@@ -1,6 +1,6 @@
 ## Events
 
-Error<br>
+[Error](https://github.com/jeanluc162/Omegle-.NET/wiki/OmegleAPi.Client.Error)<br>
 StrangerConnected<br>
 StrangerDisconnected<br>
 StrangerSentMessage<br>
