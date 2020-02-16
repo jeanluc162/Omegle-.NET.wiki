@@ -10,9 +10,8 @@ StrangerWaiting<br>
 
 
 ## Methods
-
-Boolean Connect()<br>
-void Disconnect()<br>
+[Boolean Connect()](https://github.com/jeanluc162/Omegle-.NET/wiki/OmegleAPI.Client.Connect)<br>
+[void Disconnect()](https://github.com/jeanluc162/Omegle-.NET/wiki/OmegleAPI.Client.Disconnect)<br>
 Boolean SendMessage(String Message)<br>
 Boolean StartTyping()<br>
 Boolean StopTyping()<br>
