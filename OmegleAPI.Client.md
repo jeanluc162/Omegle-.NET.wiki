@@ -1,18 +1,18 @@
 ## Events
 
-Error
-StrangerConnected
-StrangerDisconnected
-StrangerSentMessage
-StrangerTypingStarted
-StrangerTypingStopped
-StrangerWaiting
+Error<br>
+StrangerConnected<br>
+StrangerDisconnected<br>
+StrangerSentMessage<br>
+StrangerTypingStarted<br>
+StrangerTypingStopped<br>
+StrangerWaiting<br>
 
 
 ## Methods
 
-Boolean Connect()
-void Disconnect()
-Boolean SendMessage(String Message)
-Boolean StartTyping()
-Boolean StopTyping()
+Boolean Connect()<br>
+void Disconnect()<br>
+Boolean SendMessage(String Message)<br>
+Boolean StartTyping()<br>
+Boolean StopTyping()<br>
