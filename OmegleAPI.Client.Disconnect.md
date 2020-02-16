@@ -1,0 +1,1 @@
+Disconnects the Client from the Omegle-Server if it is connected to one.
